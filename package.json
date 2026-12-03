@@ -3,7 +3,9 @@
   "version": "1.0.0",
   "description": "Advent of Code solutions",
   "type": "module",
-  "scripts": {},
+  "scripts": {
+    "init-day": "node scripts/init-day.ts"
+  },
   "devDependencies": {
     "@types/node": "^24.10.1"
   },
